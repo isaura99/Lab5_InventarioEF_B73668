@@ -1,0 +1,50 @@
+## Visual Studio / .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Rider
+.idea/
+
+## VS Code
+.vscode/
+
+## Claude Code
+.claude/
+
+## OS
+Thumbs.db
+.DS_Store
+
+## EF Core local DB
+*.mdf
+*.ldf
+*.db
+*.db-shm
+*.db-wal
+
+## NuGet
+*.nupkg
+.nuget/
+packages/
+
+## Tooling
+*.swp
